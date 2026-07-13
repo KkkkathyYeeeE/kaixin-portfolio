@@ -1,0 +1,21 @@
+node_modules
+dist
+.pnpm-store
+.env
+.env.local
+.env.production
+.env.development
+.env*
+!.env.example
+.DS_Store
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.vscode
+.idea
+
+# Local CV source files and temporary Word lock files should stay private.
+*.docx
+~$*
